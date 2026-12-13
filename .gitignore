@@ -1,0 +1,14 @@
+
+.env
+.env.*
+venv/
+.venv/
+node_modules/
+__pycache__/
+*.pem
+*.key
+*.db
+!.env.example
+/venv/
+/__pycache__/
+/.env
